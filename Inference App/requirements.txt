@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+tensorflow
+matplotlib
+openpyxl  # Required to read .xlsx files
